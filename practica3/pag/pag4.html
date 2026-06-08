@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de Bases</title>
+    <link rel="stylesheet" href="../css/pagina4.css">
+</head>
+<body>
+    <div class="titulo"><h1>PAGINA DE CAMILA</h1></div>
+
+    <div class="padre">
+        
+
+        <div class="menu"><h1 class="nombre">MENU</h1> 
+            
+            <button type="button" class="boton" onclick="location.href='../index.html'">Pagina principal</button>
+            <button type="button" class="boton" onclick="location.href='../pag/pag2.html'">PAGINA 2</button>
+            <button type="button" class="boton" onclick="location.href='../pag/pag3.html'">PAGINA 3</button>
+            <button type="button" class="boton" onclick="location.href='../pag/pag4.html'">PAGINA 4</button>
+            <button type="button" class="boton" onclick="location.href='../pag/pag5.html'">PAGINA 5</button>
+            
+        
+        </div>
+    <div class="container">
+        <h1>Conversor de Bases</h1>
+
+        <label for="numero">Número:</label>
+        <input type="text" id="numero" placeholder="Escribe un número">
+
+        <label for="baseOrigen">Base de origen:</label>
+        <select id="baseOrigen">
+            <option value="2">Binario</option>
+            <option value="8">Octal</option>
+            <option value="10" selected>Decimal</option>
+            <option value="16">Hexadecimal</option>
+        </select>
+
+        <button id="convertir">Convertir</button>
+
+        <div class="resultado">
+            <p><strong>Binario:</strong> <span id="binario"></span></p>
+            <p><strong>Octal:</strong> <span id="octal"></span></p>
+            <p><strong>Decimal:</strong> <span id="decimal"></span></p>
+            <p><strong>Hexadecimal:</strong> <span id="hexadecimal"></span></p>
+        </div>
+    </div>
+     </div>
+    <div class="pie"><h5>DESARROLLADO POR CAMILA CONDORI ARO FECHA:04/06/2026</h5></div>
+
+    <script src="../js/p4.js"></script>
+</body>
+</html>

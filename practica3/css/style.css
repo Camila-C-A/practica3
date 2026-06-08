@@ -1,0 +1,84 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Poppins', sans-serif;
+    background: #05193e;
+}
+.padre{
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    
+}
+.titulo{
+    font-size: 30px;
+    color: #fff;
+    text-shadow: 0 0 10px #000;
+    text-align: center;
+    
+}
+.menu{
+    background-image: url("../img/lila.jpg");
+    background-size: cover;
+    width: 50%;
+    height: 90%;
+    margin: 30px;
+    border-radius: 10px;   
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-size: 200%;
+    gap: 15px;
+    
+     
+}
+.paz{
+    background-image: url("../img/monte.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 50%;
+    height: 90%;
+    margin: 30px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 200%;
+    gap: 12%;
+}
+.pie{
+    background:rgb(226, 160, 226);
+    width: 100%;
+    height: 50px;
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.boton{
+    display: inline-block;
+    margin: 10px auto;
+    padding: 15px 30px; /*aumenta el tamaño del boton*/
+    border:5px;
+    border-style: solid;
+    border-radius: 15px;
+    border-color: rgb(147, 241, 248);
+    font-size: 20px; /*hace la letra mas grande*/
+    
+    
+}
+.nombre{
+    text-align: center;
+    width: 100%;
+    margin-bottom: 15%;
+    counter-reset: 5%;
+    color: #fff;
+
+} 

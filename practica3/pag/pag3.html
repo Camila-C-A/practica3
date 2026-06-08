@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/pag.css">
+</head>
+<body>
+ <div class="titulo"><h1>PAGINA DE CAMILA</h1></div>
+
+    <div class="padre">
+        
+
+        <div class="menu"><h1 class="nombre">MENU</h1> 
+            
+            <button type="button" class="boton" onclick="location.href='../index.html'">Pagina principal</button>
+            <button type="button" class="boton" onclick="location.href='../pag/pag2.html'">PAGINA 2</button>
+            <button type="button" class="boton" onclick="location.href='../pag/pag3.html'">PAGINA 3</button>
+            <button type="button" class="boton" onclick="location.href='../pag/pag4.html'">PAGINA 4</button>
+            <button type="button" class="boton" onclick="location.href='../pag/pag5.html'">PAGINA 5</button>
+            
+        
+        </div>
+
+         <div class="form-container">
+        <h2>Formulario de Datos Personales</h2>
+        <form id="personalForm" novalidate>
+            
+            <label for="nombre">Nombre completo:</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Ej: Juan Pérez" required>
+
+            
+            <label for="email">Correo electrónico:</label>
+            <input type="email" id="email" name="email" placeholder="ejemplo@correo.com" required>
+
+            
+            <label for="telefono">Teléfono:</label>
+            <input type="tel" id="telefono" name="telefono" placeholder="Ej: 71234567" pattern="[0-9]{8,15}" required>
+
+            
+            <label for="fecha">Fecha de nacimiento:</label>
+            <input type="date" id="fecha" name="fecha" required>
+
+            
+            <label for="genero">Género:</label>
+            <select id="genero" name="genero" required>
+                <option value="">Seleccione...</option>
+                <option value="masculino">Masculino</option>
+                <option value="femenino">Femenino</option>
+                <option value="otro">Otro</option>
+            </select>
+
+            
+            <button type="submit">Enviar</button>
+        </form>
+        <p id="mensaje"></p>
+    </div>
+
+    <script src="../js/p3.js"></script>
+
+                
+            
+        
+        </div>
+
+    </div>
+    <div class="pie"><h5>DESARROLLADO POR CAMILA CONDORI ARO FECHA:04/06/2026</h5></div>
+    
+</body>
+</html>
